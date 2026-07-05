@@ -1,0 +1,318 @@
+SOURCE DOCUMENT: FICHE_RENSEIGNEMENT_INDUSTRIELLE_OCT.docx
+TYPE: Fiche de renseignement ISP convertie en texte pour ingestion dans une base de connaissance.
+
+==============================
+FICHE RENSEIGNEMENT INDUSTRIELLE OCT
+==============================
+
+REPUBLIC OF CAMEROON
+
+Peace- Work - Fatherland
+
+REPUBLIQUE DU CAMEROUN
+
+Paix-Travail–Patrie
+
+Formations sanctionnées par:
+
+DQP-CQP-AQP
+
+MINISTERE DE L’EMPLOI ET DE LA FORMATION PROFESSIONNELLE
+
+MINISTRY OF EMPLOYMENT AND VOCATIONAL TRAINING
+
+Un avenir sûr pour un développement durable
+
+Agr: N° 353/MINEFOP/SG/DFOP/SDGSF/SACD Agr: N° 187/MINEFOP/SG/DFOP/SDGSF/SACD
+
+Agr: N° 187/MINEFOP/SG/DFOP/SDGSF/SACD
+
+Spécialité
+
+Niveau
+
+Frais de scolarité
+
+1ère tranche + inscription
+
+2ème tranche
+
+3ème tranche
+
+Cursus classique
+
+Cursus en alternance
+
+Classique
+
+Alternance
+
+Classique
+
+Alternance
+
+Classique
+
+Alternance
+
+Management QHSE (Qualité Hygiène Sécurité Environnement)
+
+Bacc+2 ou plus
+
+375 000
+
+425 000
+
+180 000
+
+200 000
+
+125 000
+
+140 000
+
+100 000
+
+115 000
+
+Technicien HSE (Hygiène Sécurité Environnement)
+
+Classe Tle ou plus
+
+320 000
+
+370 000
+
+160 000
+
+180 000
+
+100 000
+
+125 000
+
+90 000
+
+100 000
+
+Génie Civil (Technicien en Bâtiment)
+
+BEPC/CAP ou plus
+
+340 000
+
+400 000
+
+160 000
+
+190 000
+
+110 000
+
+140 000
+
+100 000
+
+100 000
+
+Chaudronnerie, Soudure Industrielle, Tuyauterie
+
+BEPC/CAP ou plus
+
+340 000
+
+400 000
+
+160 000
+
+190 000
+
+110 000
+
+140 000
+
+100 000
+
+100 000
+
+Plomberie, Installation Sanitaire & Hydraulique
+
+BEPC/CAP ou plus
+
+340 000
+
+400 000
+
+160 000
+
+190 000
+
+110 000
+
+140 000
+
+100 000
+
+100 000
+
+Froid & Climatisation (FC)
+
+BEPC/CAP ou plus
+
+340 000
+
+400 000
+
+160 000
+
+190 000
+
+110 000
+
+140 000
+
+100 000
+
+100 000
+
+Electricité Bâtiment (EB)
+
+BEPC/CAP ou plus
+
+300 000
+
+350 000
+
+150 000
+
+170 000
+
+100 000
+
+110 000
+
+80 000
+
+100 000
+
+Electricité Industrielle & Automatisme (EIA)
+
+BEPC/CAP ou plus
+
+375 000
+
+425 000
+
+180 000
+
+200 000
+
+180 000
+
+140 000
+
+125 000
+
+115 000
+
+Sécurité Electronique /Installation Caméra de surveillance & Biométrie
+
+BEPC/CAP ou plus
+
+320 000
+
+370 000
+
+160 000
+
+180 000
+
+100 000
+
+125 000
+
+90 000
+
+100 000
+
+Conducteur des machines d’imprimerie
+
+BEPC/CAP ou plus
+
+550 000
+
+550 000
+
+250 000
+
+250 000
+
+150 000
+
+150 000
+
+150 000
+
+150 000
+
+Date de rentrées:
+
+15 Sept. & 13 Oct 26
+
+Autres frais:
+
+*Frais d’inscription: 30 000 FCFA
+
+*Frais d’examen et traitement de dossiers: A communiquer après la décision ministérielle
+
+Modalités de paiement:
+
+Option 1: Paiement en une tranche à l’inscription avec 10% de réduction sur la scolarité
+
+Option 2: Paiement en deux tranches avec 5% de réduction à solder dans un délai d’un mois.
+
+Option 3: Paiement en trois tranches sans réduction, 1ère tranche à l'inscription,
+
+2ème tranche au plus tard le 15 Février 2025 et 3ème tranche au plus tard au 31 Mars 2026
+
+Option 4: Paiement sur échéances mensuelles à solder au plus tard le 30 Avril 2026
+
+NB: Exigez toujours votre reçu après tout paiement. Seuls les services de scolarité sont autorisés à vous délivrer un reçu.
+
+Les plus: STAGES ASSURES + EXCURSION + INITIATION A L’ENTREPRENEURIAT DIGITAL
+
+Constitution du dossier d’inscription:
+
+Photocopie de l'acte de naissance
+
+Justificatif du niveau d’étude
+
+02 photos 4*4
+
+Fiche d'inscription
+
+02 chemises cartonnées
+
+01 rame de format A4
+
+EPI (pour toutes les filières industrielles)
+
+Tél: 679301451/690323626/Whatsapp: 651798939/ispinfo1gmail.com/isp@piderc.org/www.piderc.org
+
+ISP AKWA – Immeuble en face du palais DICKA/ ISP Ndog Passi- Entrée ISP à l’Entrée carrière)/Yaoundé-Rond point Longkak(entrée Bastos)
+
+==============================
+TABLEAUX STRUCTURÉS POUR INGESTION
+==============================
+
+TABLEAU STRUCTURÉ 1
+Spécialité: Management QHSE (Qualité Hygiène Sécurité Environnement) | Niveau: Bacc+2 ou plus | Frais de scolarité - cursus classique: 375 000 | Frais de scolarité - cursus en alternance: 425 000 | 1ère tranche + inscription - classique: 180 000 | 1ère tranche + inscription - alternance: 200 000 | 2ème tranche - classique: 125 000 | 2ème tranche - alternance: 140 000 | 3ème tranche - classique: 100 000 | 3ème tranche - alternance: 115 000
+Spécialité: Technicien HSE (Hygiène Sécurité Environnement) | Niveau: Classe Tle ou plus | Frais de scolarité - cursus classique: 320 000 | Frais de scolarité - cursus en alternance: 370 000 | 1ère tranche + inscription - classique: 160 000 | 1ère tranche + inscription - alternance: 180 000 | 2ème tranche - classique: 100 000 | 2ème tranche - alternance: 125 000 | 3ème tranche - classique: 90 000 | 3ème tranche - alternance: 100 000
+Spécialité: Génie Civil (Technicien en Bâtiment) | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 340 000 | Frais de scolarité - cursus en alternance: 400 000 | 1ère tranche + inscription - classique: 160 000 | 1ère tranche + inscription - alternance: 190 000 | 2ème tranche - classique: 110 000 | 2ème tranche - alternance: 140 000 | 3ème tranche - classique: 100 000 | 3ème tranche - alternance: 100 000
+Spécialité: Chaudronnerie, Soudure Industrielle, Tuyauterie | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 340 000 | Frais de scolarité - cursus en alternance: 400 000 | 1ère tranche + inscription - classique: 160 000 | 1ère tranche + inscription - alternance: 190 000 | 2ème tranche - classique: 110 000 | 2ème tranche - alternance: 140 000 | 3ème tranche - classique: 100 000 | 3ème tranche - alternance: 100 000
+Spécialité: Plomberie, Installation Sanitaire & Hydraulique | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 340 000 | Frais de scolarité - cursus en alternance: 400 000 | 1ère tranche + inscription - classique: 160 000 | 1ère tranche + inscription - alternance: 190 000 | 2ème tranche - classique: 110 000 | 2ème tranche - alternance: 140 000 | 3ème tranche - classique: 100 000 | 3ème tranche - alternance: 100 000
+Spécialité: Froid & Climatisation (FC) | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 340 000 | Frais de scolarité - cursus en alternance: 400 000 | 1ère tranche + inscription - classique: 160 000 | 1ère tranche + inscription - alternance: 190 000 | 2ème tranche - classique: 110 000 | 2ème tranche - alternance: 140 000 | 3ème tranche - classique: 100 000 | 3ème tranche - alternance: 100 000
+Spécialité: Electricité Bâtiment (EB) | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 300 000 | Frais de scolarité - cursus en alternance: 350 000 | 1ère tranche + inscription - classique: 150 000 | 1ère tranche + inscription - alternance: 170 000 | 2ème tranche - classique: 100 000 | 2ème tranche - alternance: 110 000 | 3ème tranche - classique: 80 000 | 3ème tranche - alternance: 100 000
+Spécialité: Electricité Industrielle & Automatisme (EIA) | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 375 000 | Frais de scolarité - cursus en alternance: 425 000 | 1ère tranche + inscription - classique: 180 000 | 1ère tranche + inscription - alternance: 200 000 | 2ème tranche - classique: 180 000 | 2ème tranche - alternance: 140 000 | 3ème tranche - classique: 125 000 | 3ème tranche - alternance: 115 000
+Spécialité: Sécurité Electronique /Installation Caméra de surveillance & Biométrie | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 320 000 | Frais de scolarité - cursus en alternance: 370 000 | 1ère tranche + inscription - classique: 160 000 | 1ère tranche + inscription - alternance: 180 000 | 2ème tranche - classique: 100 000 | 2ème tranche - alternance: 125 000 | 3ème tranche - classique: 90 000 | 3ème tranche - alternance: 100 000
+Spécialité: Conducteur des machines d’imprimerie | Niveau: BEPC/CAP ou plus | Frais de scolarité - cursus classique: 550 000 | Frais de scolarité - cursus en alternance: 550 000 | 1ère tranche + inscription - classique: 250 000 | 1ère tranche + inscription - alternance: 250 000 | 2ème tranche - classique: 150 000 | 2ème tranche - alternance: 150 000 | 3ème tranche - classique: 150 000 | 3ème tranche - alternance: 150 000

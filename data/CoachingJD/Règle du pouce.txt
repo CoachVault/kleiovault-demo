@@ -1,0 +1,6 @@
+Règle du pouce (si intéressant, faites directement votre offre d’achat, sinon passez aux étapes suivantes)
+Lorsque le chauffage est à la charge des locataires: Prix vente approximatif =RB*0,6*MRN 
+Lorsque le chauffage est à la charge du propriétaire: Prix vente approximatif =RB*0,5*MRN
+        RB= Revenu Brut
+        MRN = Multiplicateur de revenu net
+

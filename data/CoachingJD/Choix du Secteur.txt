@@ -1,0 +1,127 @@
+ANALYSE DE SON SECTEUR
+                                                    (Voir Q&A_23_11_2022_calcul MRN-MRB)
+1-Connaissance du secteur
+Distance par rapport à ma résidence principale (max 30 min)
+Présence des compagnies de gestion
+Taux de criminalité
+Le taux de chômage
+Le prix médian des loyers
+Revenu des ménages
+Évolution de la population
+Service de transport en commun
+Répartition des écoles
+Projets d’urbanisation et d’ infrastructures
+Dresser la liste des propriétaires (voir rôle d’évaluation)
+2-Indicateurs immobiliers
+But : comparer les immeubles récemment vendues dans son secteur
+Taux d’inoccupation : nombre de logement vide sur une proportion de 100 logements
+Revenu net d’opération : revenu brut moins les charges d’opération (n’inclut pas les frais d’hypothèque)
+MRN : Multiplicateur de revenu net 
+MRB : Multiplicateur de revenu brut
+TGA : Taux global d’actualisation 
+Sites :
+Centris : https://www.centris.ca/ 
+Rapport 2022 SCHL :
+https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/market-reports/rental-market-report/rental-market-report-2021-fr.pdf?rev=a7a676b6-6bba-4303-8efd-42bbf8bf25e1 
+Données sur le Marché locatif SCHL :
+https://www.cmhc-schl.gc.ca/fr/professionnels/marche-du-logement-donnees-et-recherche 
+https://www.cmhc-schl.gc.ca/fr/professionnels/marche-du-logement-donnees-et-recherche/donnees-sur-le-logement/tableaux-de-donnees/donnees-sur-le-marche-locatif 
+Enquête taux d’inoccupation SCHL :
+https://www.cmhc-schl.gc.ca/fr/professionnels/marche-du-logement-donnees-et-recherche/donnees-sur-le-logement/tableaux-de-donnees/donnees-sur-le-marche-locatif/enquete-sur-les-logements-locatifs-centres-urbains-taux-dinoccupation 
+PMML/perspectives sur le marché : https://pmml.ca/rapports/?gclid=Cj0KCQiAg_KbBhDLARIsANx7wAwtwYYQMyqmPk93f3xICQUm_C_u9jfZBIEVU-rw5UD7WL4oquJVEgEaAlQQEALw_wcB 
+Rapport JLR 
+https://solutions.jlr.ca/fr/publications 
+https://solutions.jlr.ca/fr/publications/rapport-trimestriel-marche-immobilier-quebec 
+Ray Harvey (ville de Québec) : https://www.rayharvey.ca/rapport-multiplex
+https://www.journaldemontreal.com/argent/immobilier/transactions-immobilieres  
+https://stats.crea.ca/fr-CA/ 
+https://www.ontario.ca/fr/page/donnees-demographiques-de-lontario 
+https://www150.statcan.gc.ca/n1/pub/91-215-x/91-215-x2022001-fra.htm 
+https://gnb.socrata.com/browse?tags=croissance+d%C3%A9mographique 
+https://www.properstar.ca/canada/ontario/prix-immobilier 
+https://www.combien-coute.net/prixm2-centre/canada/toronto-ontario/
+https://indiceprixdemaison.ca/#maps=c11 
+https://www.century21global.com/fr/l/homes-for-sale/Canada,Alberta 
+https://fcnb.ca/fr/immobilier/acheter-de-limmobilier-au-nouveau-brunswick 
+Police de votre secteur
+Ministère de la Justice
+Ministère de l’économie
+3- Calcul du MRB-MRN-TGA
+Formule :
+MRN = Prix de vente /Revenu Net
+MRB = Prix de vente/Revenu Brut
+TGA = 1/MRN
+Calcul :
+Prendre une dizaine d’immeubles de son secteur
+Calculer le RN de chaque immeuble
+Calculer le MRB de chaque immeuble
+Calculer le MRN de chaque immeuble
+Calculer le MRB Moyen = somme des MRB /nombre d’immeubles 
+Calculer le MRN moyen = somme des MRN/nombre d’immeubles
+Calculer le TGA 
+4- Cas pratique : 
+Quartier : Beauport (ville de Québec)
+Immeuble 1 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/10214009?view=Summary&uc=8
+Prix de vente : 334800
+RB : 31740
+RN =25416
+MRB =11
+MRN =13
+Immeuble 2 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/28088062?view=Summary&uc=4
+Prix de vente : 430000
+RB : 31020
+RN =23476
+MRB =14
+MRN =18
+Immeuble 3 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/20514203?view=Summary&uc=5 
+
+Prix de vente : 399000
+RB : 33744
+RN =28564
+MRB=12
+MRN =14
+Immeuble 4 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/19744117?view=Summary&uc=6  
+Prix de vente : 529000
+RB : 37320
+RN =31126
+MRB =14
+MRN =17
+Immeuble 5 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/24621141?view=Summary&uc=7
+Prix de vente : 449000
+RB : 30864
+RN =26118
+MRB =15
+MRN =17
+Immeuble 6 :  https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/20999522?view=Summary&uc=9 
+Prix de vente : 598000
+RB : 38280
+RN =30365
+MRB =16
+MRN =20
+Immeuble 7 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/19632270?view=Summary&uc=10 
+Prix de vente : 259800
+RB : 24000
+RN =17539
+MRB =11
+MRN =15
+Immeuble 8 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/9667273?view=Summary&uc=11 
+Prix de vente : 399000
+RB : 32640
+RN =24649
+MRB =12
+MRN =16
+Immeuble 9 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/12887146?view=Summary&uc=12 
+Prix de vente : 598 000
+RB : 35 340
+RN =27346
+MRB =17
+MRN =22
+Immeuble 10 : https://www.centris.ca/fr/quadruplex~a-vendre~quebec-beauport/17998152?view=Summary&uc=13 
+Prix de vente :598 000$
+RB : 36060
+RN =28204
+MRB =16
+MRN =21
+MRB Moyen = (11+14+12+14+15+16+11+12+17+16)/10=14
+MRN Moyen = (13+18+14+17+17+20+15+16+22+21)/10=17
+TGA =1/17=0,058 = 6%

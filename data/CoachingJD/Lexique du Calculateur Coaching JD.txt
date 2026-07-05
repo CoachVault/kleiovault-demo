@@ -1,0 +1,329 @@
+Statistiques du Marché
+Libellé
+Description
+Caractère
+Taux frais administratif
+pourcentage des revenus bruts qui sera réservé aux dépenses liés à la gestion de l’immeuble
+Important
+MRB du secteur
+Multiplicateur de revenu brut du secteur où se trouve l’immeuble
+Facultatif
+MRN du secteur
+
+
+Multiplicateur de revenu Net du secteur où se trouve l’immeuble
+Facultatif
+TGA du secteur(%)
+Taux global d’actualisation du secteur où se trouve l’immeuble
+Facultatif
+Taux de vacances(%)
+Part d’unités vacantes dans l’immeuble
+Nécessaire
+Taux de créances divers (%)
+
+
+Pourcentage de la Créance ou effet dont on ne peut recouvrer le montant du débiteur
+Nécessaire
+Taux de réserve (%)
+
+
+Pourcentage du revenu brut en prévision des travaux majeurs
+Nécessaire
+Frais de déneigement par porte (annuel)
+
+
+Appeler les déneigeurs du secteur pour avoir le prix par porte.
+Nécessaire (sauf si le déneigement est à la charge des locataires)
+Frais de tonte de pelouse par porte (annuel)
+
+
+Environ 300$ à 350$ pour tout l’immeuble par an.
+Diviser le montant total par le nombre d’unité.
+Important
+Dépenses courantes par porte (annuel)
+
+
+500 à 600$ par porte
+Important
+
+
+
+
+Renseignements sur l’immeuble
+Libellé
+Description
+Caractère
+Nombre d'unité
+
+
+Nombre de logements de l’immeuble
+NB : les chambres ne  sont pas comptées comme des logements
+Nécessaire
+Prix demandé
+
+
+Prix auquel le propriétaire vend l’immeuble
+Important
+Plus-Value après 1 an
+
+
+Prise de valeur annuelle. 
+Environ 2,5% (varie selon le secteur)
+
+
+Calcul automatique
+Taux de Mise de fonds (%)
+
+
+Minimum Financement assuré :
+5% pour 1 et 2 logements
+10% pour les 3 et 4 logements
+15% pour les 5 logements et plus
+
+Minimum Financement Conventionnel :
+20% pour 1 à 4 logements
+25 % pour 5 logements et plus
+Nécessaire
+Mise de fonds
+
+
+Montant versé pour l’achat de l’immeuble
+Calcul automatique
+
+
+Revenus
+Libellé
+Description
+Caractère
+Loyers bruts (annuel)
+
+
+Loyers bruts effectifs
+Nécessaire
+Loyers nets (annuel)
+
+
+Loyers bruts – loyers vacants
+Calcul automatique
+Loyers vacants (annuel)
+
+
+Loyers bruts x taux de vacances)
+NB : mettre ce montant de côté comme prévision
+Calcul automatique
+Stationnement (annuel)
+
+
+Revenus de stationnement, garage 
+S’il y a lieu
+Entretien ménager (annuel)
+
+
+Revenus issus de l’entretien ménager. Ex : Buanderie payante dans l’immeuble
+S’il y a lieu
+Autres revenus (annuel)
+
+
+Ex : locker
+S’il y a lieu
+Revenus bruts (annuel)
+
+
+Somme des loyers nets et des autres types de revenus
+Calcul automatique
+Revenus nets (annuel)
+
+
+Revenus bruts – total dépenses
+Calcul automatique
+
+
+Dépenses
+Libellé
+Description
+Caractère
+Assurances (annuel)
+
+
+Environ 2500$ à 3000$ pour les petits plex.
+Environ 4000$ pour les 5 plex et plus.
+NB : Ne pas tenir compte de l’assurance du vendeur car, vos profils sont différents
+Nécessaire
+
+Électricité (annuel)
+
+
+Frais d’électricité
+(vérifier qui du locateur ou locataire a la charge)
+S’il y a lieu
+Combustible (gaz ou mazout) par an
+
+
+Frais de chauffage
+S’il y a lieu
+Taxe municipale
+
+
+Vérifier le rôle de taxation (parfois le vendeur indique le montant l’année précédente)
+Nécessaire
+Taxe scolaire
+
+
+Vérifier sur le site de la commission scolaire
+Nécessaire
+Autres dépenses
+
+
+Toute autre dépense mentionnée par le vendeur
+S’il y a lieu
+Dépense d'exploitation
+
+
+Toute autre dépense mentionnée par le vendeur
+S’il y a lieu
+
+
+
+
+
+
+
+Frais de banque et autre prêteurs
+Libellé
+Description
+Caractère
+Montant du prêt
+
+
+Montant offert – la mise de fonds
+Calcul automatique
+Taux d'intérêt annuel (%)
+
+
+Utiliser le taux de qualification (taux d’intérêt actuel du marché + 2%)
+Nécessaire
+Amortissement
+
+
+
+Nombre de versements fixes ou d'années prévu pour le remboursement intégral d'un prêt hypothécaire
+
+
+
+
+
+Nécessaire
+Paiement hypothécaire mensuel
+
+
+Montant mensuel (Intérêt + capital)
+Calcul automatique
+
+Paiement hypothécaire annuel
+
+
+Montant annuel (Intérêt + capital)
+Calcul automatique
+Montant BPV
+
+
+BPV : balance de prix de vente
+Maximum de 50% de la mise de fonds
+S’il y a lieu
+Taux d'intérêt BPV (%)
+
+
+Généralement 3 %
+S’il y a lieu
+Terme BPV
+
+
+En fonction du terme que vous souhaitez prendre
+S’il y a lieu
+Remboursement intérêt BPV 1er mois
+
+
+Montant intérêt BPV
+NB : Négocier pour ne rembourser que les intérêts tout au long du terme
+Calcul automatique
+Remboursement en capital 1er mois
+Montant de la partie capitale de votre hypothèque mensuelle.
+Calcul automatique
+
+
+
+
+
+
+
+Résultat
+Libellé
+Description
+Caractère
+Prix offert
+
+
+Prix auquel vous allez acheter l’immeuble
+nécessaire
+
+Rendement courant (%)
+
+
+Aussi appelé rendement locatif brut, il permet de déterminer l’intérêt ou non d’un bien immobilier.
+C’est le rapport entre les revenus nets d’opération et le prix offert
+
+
+Calcul automatique
+Rendement sur la mise de fonds (%)
+
+
+Rentabilité sur les fonds investis.
+
+NB : Plus la mise de fonds est petite, plus la rentabilité est élevée
+Calcul automatique
+Taux de recouvrement de la dette (%)
+
+
+Aussi appelé ratio de couverture de la dette représente le rapport entre les revenus nets d’opération et le service de la dette 
+Permet au prêteur de fixer le montant maximal du prêt en fonction des revenus de l’immeuble
+Idéal entre 1,1 et 1,3
+Calcul automatique
+Service de la dette
+
+
+hypothèque Annuel + Remboursement  Annuel BPV (s’il y’a lieu)
+Calcul automatique
+Ratio de la dette (%)
+
+
+Rapport entre les dépenses d’exploitation et les loyers bruts
+Autour de 40% lorsque le chauffage est à la charge des locataires
+Autour de 50% lorsque le chauffage est à la charge du propriétaire
+Calcul automatique
+CashFlow annuel
+
+
+Aussi appelé surplus de trésorerie, il s’agit de la liquidité que génère l’immeuble (Revenus – toutes les dépenses)
+Calcul automatique
+MRB
+
+
+Multiplicateur de revenus bruts de l’immeuble (à comparer avec celui du secteur)
+Calcul automatique
+MRN
+
+
+Multiplicateur de revenus net de l’immeuble (à comparer avec celui du secteur)
+Calcul automatique
+TGA (%)
+
+
+Taux global d’actualisation de l’immeuble (à comparer avec celui du secteur)
+Calcul automatique
+
+
+Légende :
+Facultatif : L’élément n’est pas pris en compte dans le calcul de la rentabilité
+Important : L’élément est flexible, vous pouvez le modifier selon votre tolérance au risque.
+Nécessaire : L’élément est à obligatoire pour le calcul de la rentabilité
+

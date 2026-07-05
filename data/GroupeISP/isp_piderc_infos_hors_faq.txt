@@ -1,0 +1,559 @@
+BASE DE CONNAISSANCE ISP / PIDERC — INFORMATIONS HORS FAQ
+Source principale : https://piderc.org/
+Pages consultées : Accueil, Le Président, Le Groupe ISP, Cycles de formation, Bourses de formation, Contact, Organigramme ISP.
+Date d’extraction : 2026-07-03
+Note : ce fichier complète le fichier FAQ déjà préparé. Il exclut volontairement la page FAQ pour éviter les doublons.
+
+============================================================
+1. IDENTITÉ DE L’INSTITUTION
+============================================================
+
+Nom principal : ISP.
+Nom complet utilisé sur le site : Institut de Spécialisation du PIDERC.
+Autre entité citée : Institut Supérieur Panafricain, souvent désigné ISPAN.
+Positionnement : centre / école / institut de formation professionnelle et d’enseignement supérieur.
+Mission générale : professionnaliser les étudiants camerounais et d’ailleurs, faciliter leur insertion professionnelle et former les futurs leaders africains.
+Slogan / promesse : « L’ISP, le leader de demain ».
+
+L’ISP est présenté comme un institut d’enseignement privé spécialisé dans la professionnalisation et l’insertion professionnelle. L’établissement met l’accent sur l’orientation, la formation et l’emploi, avec une pédagogie pratique et un accompagnement vers l’insertion professionnelle.
+
+L’ISP indique avoir été agréé en novembre 2007. Le site présente aussi le Groupe ISP comme une structure issue d’une métamorphose après 15 années d’existence célébrées le 1er octobre 2022.
+
+============================================================
+2. POSITIONNEMENT ET PROMESSE DE VALEUR
+============================================================
+
+L’ISP met en avant plusieurs éléments différenciateurs :
+
+- Formations 100% pratiques.
+- Visites d’entreprises et journées portes ouvertes pour permettre aux apprenants de découvrir le milieu professionnel.
+- Stages assurés, présentés comme une passerelle vers l’insertion professionnelle.
+- Formation des leaders à travers des séminaires de leadership, de développement personnel et d’entrepreneuriat.
+- Accompagnement individualisé par les équipes pédagogiques, administratives et les conseillers formation.
+- Pédagogie par l’action, projets d’étude, travaux pratiques et immersion en entreprise.
+- Collaboration avec des entreprises partenaires.
+- Orientation pour aider l’apprenant à choisir une filière conforme à son potentiel, ses aspirations et les besoins du marché.
+
+L’objectif est de préparer les apprenants à répondre aux besoins du marché de l’emploi et à devenir rapidement opérationnels.
+
+============================================================
+3. MOT DU PRÉSIDENT ET VISION
+============================================================
+
+Président : Gustave TCHOUAMO.
+
+Le mot du président insiste sur le rôle de l’école dans le développement des nations et sur la nécessité de créer un modèle éducatif adapté aux réalités africaines. L’ISP se positionne comme un acteur engagé dans la construction d’une nouvelle Afrique à travers l’éducation, la professionnalisation et le leadership.
+
+La vision repose sur le triptyque : orientation, formation, emploi.
+
+L’ISP affirme travailler depuis sa création en novembre 2007 à former des leaders africains avec « les têtes bien faites et non les têtes pleines ». L’établissement met également en avant ses partenariats stratégiques, notamment avec l’Université de Douala, l’ESSEC Business School, l’École Nationale Supérieure Polytechnique de Douala et l’Institut Sorbonne International de France.
+
+Le président souligne qu’une bonne orientation dans le choix des filières et métiers est essentielle, mais qu’un suivi rigoureux jusqu’à l’insertion professionnelle reste la clé de l’épanouissement social et familial de l’apprenant.
+
+============================================================
+4. 11 RAISONS DE CHOISIR L’ISP
+============================================================
+
+1. Les apprenants bénéficient du conseil d’experts pour faire le meilleur choix de formation.
+2. L’ISP propose des séminaires de développement personnel et de renforcement du potentiel entrepreneurial.
+3. Les formations visent l’acquisition de compétences métier et l’opérationnalité directe.
+4. L’établissement met à disposition un plateau technique avec du matériel de pointe.
+5. Les conventions de partenariat favorisent l’accès aux stages et à l’emploi.
+6. Les séances de travaux pratiques sont multipliées dans toutes les filières.
+7. Pendant les séances pratiques, l’ISP met en avant le principe d’un ordinateur par étudiant.
+8. L’ISP forme les apprenants à occuper des postes stratégiques en entreprise.
+9. L’école façonne l’esprit de leadership et d’impact.
+10. L’accompagnement se poursuit jusqu’à l’insertion professionnelle.
+11. Les apprenants peuvent poursuivre leurs études dans une école étrangère en ingénierie et architecture.
+
+============================================================
+5. STRUCTURE DU GROUPE ISP
+============================================================
+
+Le Groupe ISP est présenté comme composé de deux sous-entités indépendantes :
+
+A. Institut de Formation Professionnelle et de Spécialisation du PIDERC
+- Agréé en novembre 2007.
+- Agréments renouvelés cités : N° 187MINEFOP/SG/FOP/SGSF/SACD et N° 353/MINEFOP/SG/DFOP/SDGSF/SACD, délivrés par le ministère de l’Emploi et de la Formation Professionnelle du Cameroun.
+- Spécialisation : formation professionnelle et formation continue.
+- Objectif : offrir des qualifications, combler les insuffisances du cursus scolaire ou académique, favoriser l’employabilité, renforcer les compétences et recycler les travailleurs.
+
+B. Institut Supérieur Panafricain — ISPAN
+- Entité orientée enseignement supérieur.
+- Tutelles / partenariats cités : Université de Douala, ESSEC Business School, École Nationale Supérieure Polytechnique de Douala.
+- Cycles proposés : BTS, Licences Professionnelles et Masters Professionnels.
+- Objectif : former des cadres et cadres supérieurs capables d’apporter une plus-value aux entreprises.
+
+Le Groupe ISP indique également une convention avec l’Institut Sorbonne International de France, permettant une double diplomation et une certification du diplôme des étudiants afin de valoriser leurs compétences à l’international.
+
+============================================================
+6. ORGANIGRAMME — VERSION JUIN 2023
+============================================================
+
+L’organigramme ISP version juin 2023 présente la structure suivante :
+
+- Conseil d’administration
+  - Direction Générale
+    - Direction des affaires administratives et financières
+      - Scolarité & Caisse
+      - Comptabilité & Finance
+      - Gestion du Personnel
+      - Affaires juridiques et gestion du contentieux
+    - Direction de la coopération & prospective
+      - Service d’Orientation
+      - Service Marketing & Communication
+      - Service de Coopération & Intermédiation
+    - Direction des affaires académiques
+      - Formation Professionnelle
+        - Service de la Planification & suivi des Programmes
+      - Enseignement supérieur
+        - Coordination des BTS, Licences Pro & Masters Pro
+    - Direction de la recherche et du développement
+
+============================================================
+7. STAFF CITÉ SUR LE SITE
+============================================================
+
+- Gustave TCHOUAMO : Président.
+- Dr Cedric KONCHOU : Coordonnateur des BTS & Licence Professionnelle.
+- Gabriel DJAKAM : Responsable des Affaires Académiques — Formation Professionnelle.
+- Edouard KAMTCHUENG : Responsable de la Planification et du Suivi des Programmes.
+- Claudelle TCHOUAMO : Public Relationship and Communication.
+- Anicet TAKOUKAM : Responsable Administratif & Financier.
+- Ing. René BAMBOKABIWA : Chef de Département du Génie Civil.
+- Dr Jules MBAKOP : Chef de Département Fiscalité & Audit.
+- Expert Simon NGUEPI : Chef de Département Comptabilité & Gestion des Entreprises.
+- NGONO BIDZOGO : Chef de Département Commerce & Transport.
+- Pierre Florent SADEU : Chef de Département Secrétariat & Bureautique.
+- Daniel TCHUENKAM : Chef de Département Banque Finance.
+- Ing. Yannick CHATUE : Chef de Département du Génie Électrique.
+- Ing. Pierre Elie MOUKOUELLE : Chef de Département du Génie Mécanique et Fabrication.
+
+============================================================
+8. CYCLES DE FORMATION DISPONIBLES
+============================================================
+
+Le site présente les grands cycles suivants :
+
+- Formation Professionnelle.
+- Formation Continue.
+- Enseignement supérieur / Cycle BTS.
+- Cycle des Certifications.
+- Cycle des Licences Professionnelles et Masters Professionnels.
+- Formation en Alternance.
+- Recyclage des cadres, cadres supérieurs et chefs d’entreprises.
+
+============================================================
+9. FORMATION PROFESSIONNELLE — APPROCHE ET PÉDAGOGIE
+============================================================
+
+La formation professionnelle à l’ISP repose sur une progression par étapes :
+
+- Tronc commun pour harmoniser les connaissances de base.
+- Séminaires et ateliers comme innovations pédagogiques.
+- Expertise métier pour rendre l’apprenant opérationnel et adapté aux exigences du milieu professionnel.
+
+L’ISP met en avant une philosophie d’apprentissage par l’action, appelée culture projet. Les enseignements théoriques sont renforcés par des projets d’étude, individuels ou en équipe, qui permettent de développer la réflexion, l’analyse et le management.
+
+La collaboration avec les entreprises est présentée comme centrale dans la professionnalisation du candidat. Les entreprises peuvent proposer des missions en lien avec le cursus, participer au suivi et aux évaluations, et contribuer à valider un référentiel de compétences.
+
+============================================================
+10. FILIÈRES DE FORMATION PROFESSIONNELLE
+============================================================
+
+A. Sciences de Gestion & Commerce
+- Secrétariat Bureautique Bilingue.
+- Secrétariat Comptable.
+- Comptabilité Informatisée & Gestion.
+- Douane & Transit / Déclarant en Douane.
+- Fiscalité & Audit.
+- Logistique & Transport.
+- Marketing, Communication & Vente.
+- Secrétariat / Assistante de Direction.
+
+B. Graphisme & Multimédia
+- Montage & réalisation vidéo.
+- Graphisme de production / Infographie 2D/3D.
+
+C. Génie Informatique & Télécom
+- Réseaux Informatiques & Télécom.
+- Développement Web.
+- Développement d’Application.
+- Maintenance des Systèmes Informatiques & Réseaux.
+
+D. Industrie & Technologie
+- QHSE — Qualité, Hygiène, Sécurité, Environnement.
+- Chaudronnerie, Soudure, Tuyauterie.
+- Froid & Climatisation.
+- Électronique, Sécurité, installation caméra vidéosurveillance.
+- Plomberie, Installation sanitaire, Hydraulique.
+- Électricité Industrielle & Automatisme.
+- Génie Civil.
+
+============================================================
+11. CURSUS EN FORMATION PROFESSIONNELLE
+============================================================
+
+A. Cursus de formation initiale
+Ce cursus s’adresse aux candidats n’ayant aucun prérequis dans leur domaine. L’ISP prévoit des modules de base en tronc commun sur une période de deux mois. Cette phase prépare l’apprenant à s’adapter aux modules de spécialité.
+
+B. Cursus de formation continue
+La formation continue s’adresse aux stagiaires, salariés ou non, qui ont déjà acquis des notions de base à l’école ou par la pratique quotidienne en entreprise. Elle vise l’actualisation et le renforcement des compétences pour rester compétitif sur le marché du travail.
+
+C. Cursus de formation en alternance
+Chaque alternant est encadré par un tuteur pédagogique et un maître d’apprentissage en entreprise. La progression est suivie par des contrôles réguliers des connaissances. Des cours de soutien peuvent être organisés pour les candidats en difficulté.
+
+D. Cursus de formation E-learning
+L’ISP propose des parcours 100% à distance dans des domaines de l’entreprise tels que Management et Leadership, Marketing, Management de projet, Commerce et Informatique. Ces parcours s’adressent notamment aux professionnels qui souhaitent actualiser ou approfondir leurs compétences malgré des contraintes de temps ou de mobilité.
+
+============================================================
+12. CYCLE BTS — PRÉSENTATION GÉNÉRALE
+============================================================
+
+Le cycle BTS est accessible aux titulaires du Baccalauréat, quelle que soit la série. Les étudiants peuvent s’inscrire aux sessions d’admission pour un BTS en cycle initial ou en alternance à partir de la deuxième année.
+
+L’ISP indique disposer de partenariats avec des entreprises locales et des multinationales. Le cycle BTS vise à renforcer les savoirs académiques tout en développant des compétences professionnelles et en valorisant l’expérience en entreprise.
+
+Les apprenants bénéficient d’un accompagnement individualisé par les équipes pédagogiques, administratives et les conseillers formation.
+
+============================================================
+13. FILIÈRES BTS
+============================================================
+
+A. Pôle Gestion & Commerce
+- Commerce International.
+- Logistique & Transport.
+- Comptabilité & Gestion des Entreprises.
+- Gestion des Ressources Humaines.
+- Banque & Finance.
+- Communication des Organisations.
+- Marketing Commerce Vente.
+- Assistance Manager.
+- Douane Transit.
+
+B. Pôle Technologie
+- Réseaux & Télécom.
+- Gestion des Systèmes d’Information.
+- Génie Logiciel.
+- Infographie & Web Design.
+- Marketing Digital / Numérique & E-Commerce.
+- Maintenance des Systèmes Informatiques.
+
+C. Pôle Industrie
+- Fabrication Mécanique.
+- Froid & Climatisation.
+- Plomberie & Installation Sanitaire.
+- Électrotechnique.
+- Génie Civil.
+
+============================================================
+14. BTS DOUANE TRANSIT — RÉSUMÉ
+============================================================
+
+Le BTS Douane Transit prépare au métier de déclarant en douane. Le déclarant en douane vérifie que les documents de transport des marchandises sont en règle pour le passage aux frontières. Il travaille principalement dans le secteur de l’import-export international.
+
+Objectif de la formation : former des techniciens supérieurs capables d’accompagner les opérateurs du commerce extérieur dans la préparation et l’accomplissement des opérations d’importation et d’exportation. Les apprenants sont formés aux formalités de dédouanement et aux procédures permettant d’obtenir, auprès de l’Administration des Douanes, les avantages et privilèges prévus par la réglementation.
+
+Compétences génériques :
+- Maîtrise des nouvelles technologies de l’information et de la communication.
+- Maîtrise de l’environnement juridique et économique des affaires.
+- Maîtrise de la réglementation en matière de commerce extérieur.
+- Maîtrise de l’expression écrite et orale.
+- Maîtrise des types d’actes juridiques.
+
+Compétences spécifiques :
+- Accomplir les formalités préalables à l’importation et à l’exportation.
+- Établir une cotation à l’importation et à l’exportation.
+- Établir une déclaration en détail pour tous les régimes douaniers.
+- Assurer le dédouanement d’une marchandise importée ou exportée.
+- Gérer le contentieux douanier.
+
+Qualités attendues : rigueur, organisation, opiniâtreté, diplomatie, résistance au stress et capacité à gérer les délais.
+
+============================================================
+15. FORMATION CONTINUE — FILIÈRES
+============================================================
+
+Les filières listées en formation continue sont :
+
+- Certification CISCO.
+- Marketing Digital / Digital Marketing.
+- Infographie & Webdesign.
+- Fiscalité des Entreprises.
+- Fiscalité & Audit Fiscal.
+- Douane Transit / Déclarant en Douane.
+- Comptabilité & Gestion des Entreprises.
+- Conception / Dessin Assistée par Ordinateur.
+- Ressources Humaines.
+- Comptabilité Informatisée, Fiscalité et Gestion des Entreprises.
+- Banque & Microfinance.
+- Marketing & Gestion Relation Client.
+- Montage & Pilotage des Projets.
+
+============================================================
+16. FORMATION EN ALTERNANCE — PRÉSENTATION ET FILIÈRES
+============================================================
+
+La formation en alternance est présentée comme adaptée à un contexte concurrentiel où l’apprenant doit se démarquer par sa capacité à apporter des solutions techniques, adéquates et efficaces aux problèmes des entreprises.
+
+Cette formation se déroule de façon alternée entre le cabinet / l’école et une entreprise partenaire. Elle permet à l’apprenant de vivre au quotidien les réalités professionnelles.
+
+Filières en alternance :
+- Banque Finance.
+- Marketing Digital / Transformation Digitale.
+- Infographie & Web Design.
+- Fiscalité et Gestion des Entreprises.
+- Comptabilité Informatisée, Fiscalité et Gestion des Entreprises.
+- Comptabilité, Contrôle et Audit de Gestion.
+- Fiscalité et Audit Fiscal.
+
+============================================================
+17. CYCLE DES CERTIFICATIONS
+============================================================
+
+Les certifications sont présentées comme une validation fiable des compétences et connaissances. Elles peuvent accélérer le développement professionnel, optimiser la productivité et renforcer la crédibilité de l’apprenant ou de son employeur.
+
+L’ISP prépare notamment à des certifications internationales ou reconnues dans les domaines suivants :
+
+A. Certification Cisco
+L’ISP forme aux fondamentaux de l’informatique et des réseaux, ainsi qu’à des notions approfondies de réseaux. L’objectif est de préparer l’apprenant à une certification internationale et à l’intégration de la communauté Cisco Networking Academy.
+
+B. Certification Google en Marketing Digital
+Cette certification vise à démontrer la capacité à utiliser les outils numériques et à accompagner les organisations dans leur transformation digitale.
+
+C. Certification Microsoft
+Les certifications Microsoft permettent de tester et confirmer les compétences de l’apprenant à un niveau international.
+
+D. Certification ITIL
+ITIL est présenté comme lié à la gouvernance du système d’information dans les organisations, notamment la collecte, l’analyse, la conception, le traitement et la mise en place de politiques de gouvernance.
+
+============================================================
+18. LICENCES PROFESSIONNELLES ET MASTERS PROFESSIONNELS — PRÉSENTATION
+============================================================
+
+Le cycle des Licences Professionnelles et Masters Professionnels est rattaché à l’Institut Supérieur Panafricain. Le site indique que cette école est placée sous la tutelle académique de l’Université de Douala, avec les tutelles techniques de l’École Nationale Supérieure Polytechnique de Douala et de l’ESSEC Business School.
+
+La licence professionnelle est présentée comme un système en alternance favorisant une forte immersion des apprenants en entreprise. Elle vise à rendre les étudiants opérationnels dès la sortie de l’école. Les apprenants sont en relation avec des entreprises partenaires à travers les stages, les séminaires, les conférences animées par des professionnels et consultants internationaux, ainsi que les simulations de cas.
+
+Après la licence professionnelle, l’apprenant peut :
+- Entrer directement dans la vie active.
+- Préparer en deux ans un Master Professionnel dans l’une des filières proposées.
+
+============================================================
+19. CONDITIONS D’ADMISSION — LICENCE PROFESSIONNELLE
+============================================================
+
+Peuvent s’inscrire : les diplômés de l’université, des écoles de commerce ou d’ingénieurs ayant validé au moins un Bac+2 ou un diplôme équivalent, notamment BTS, DUT, DEUG, HND, HPD, DSEP, IDE, TMS ou équivalent, quelle que soit la filière.
+
+L’accès à la formation se fait sur étude de dossier.
+
+Pièces demandées pour le dossier :
+- Photocopie certifiée conforme d’acte de naissance.
+- Demande d’inscription à retirer à la direction de l’Institut.
+- Photocopie certifiée conforme du diplôme donnant accès à la licence professionnelle.
+- Certificat médical.
+- Curriculum studiorum.
+- Photocopie de la carte nationale d’identité ou du passeport.
+- Deux photos d’identité 4x4 avec noms et prénoms inscrits au verso.
+- Frais de dossier : 10 000 FCFA.
+
+Les dossiers complets doivent être déposés au plus tard le 15 octobre de chaque année au service de la scolarité des campus Akwa ou Ndog Passi de l’Institut Supérieur Panafricain.
+
+============================================================
+20. ORGANISATION DE LA LICENCE PROFESSIONNELLE
+============================================================
+
+L’ISPAN propose une rentrée par an pour les étudiants et salariés en reconversion. La formation correspond à 900 heures, avec un stage de trois mois en entreprise équivalent à 120 heures tutorées.
+
+Calendrier indicatif :
+- Novembre à mai : cours magistraux, séminaires, conférences, simulations de cas et travaux personnels.
+- Juin à août : stage en entreprise.
+- Septembre : révisions et rattrapages.
+- Octobre : examen de fin d’année et soutenance de mémoire.
+
+Répartition pédagogique indiquée :
+- Cours magistraux : 60%.
+- Séminaires, conférences et simulations de cas : 30%.
+- Travaux personnels de l’étudiant : 10%.
+
+Approche pédagogique :
+- Méthode des cas.
+- Jeux de rôle.
+- Exercices de simulation.
+- Alternance cours / missions en entreprise.
+- Valorisation de l’expérience individuelle.
+- Développement de l’écoute, de l’action, du leadership et du travail en équipe.
+
+Les enseignements sont dispensés par des universitaires et par des professionnels issus d’entreprises publiques et privées.
+
+============================================================
+21. STAGES, ENTREPRISES ET INSERTION — LICENCES / MASTERS
+============================================================
+
+L’entreprise est au cœur de la formation à l’Institut Supérieur Panafricain.
+
+Objectifs des périodes en entreprise :
+- Développer l’esprit de décision et de négociation.
+- Mettre en pratique les enseignements théoriques.
+- Préparer l’apprenant à être opérationnel pour faciliter son insertion professionnelle.
+
+L’Institut Supérieur Panafricain développe des partenariats avec les entreprises et gère les offres de stages et d’emploi. La recherche pratique de stage est effectuée conjointement par les étudiants et l’institut. En stage, les étudiants bénéficient d’une aide personnalisée pour définir les missions à mener en entreprise.
+
+L’ISPR propose en début d’année des ateliers de recherche de stage pour les étudiants inscrits et de recherche d’emploi pour les étudiants sortants.
+
+Travail de recherche appliquée :
+Le travail de recherche appliquée est présenté comme un élément essentiel de validation du diplôme. Il permet à l’étudiant de justifier et défendre la compréhension d’une problématique professionnelle spécifique et, si possible, de contribuer à la résolution de problèmes concrets en entreprise.
+
+Projet professionnel :
+Des projets professionnels basés sur des cas réels d’entreprise sont proposés afin de rendre les étudiants opérationnels et de valider leurs acquis théoriques. Ces projets sont réalisés en équipes pluridisciplinaires et pluriculturelles.
+
+============================================================
+22. FILIÈRES DES LICENCES PROFESSIONNELLES
+============================================================
+
+Filières citées :
+- Licence professionnelle Douane et Transit.
+- Licence professionnelle Logistique Transport.
+- Licence professionnelle Génie Civil.
+- Licence professionnelle Infographie, Webdesign & Multimédia.
+- Licence professionnelle Management QHSE.
+- Licence professionnelle Génie Logiciel.
+- Licence professionnelle Management de la Qualité.
+- Licence professionnelle Marketing Digital et E-Commerce.
+- Licence professionnelle Marketing & Management Commercial.
+- Licence professionnelle Management des Opérations du Commerce International.
+
+Autres filières de Licence Pro — Marketing & Commerce :
+- Communication Publicitaire.
+- Marketing Opérationnel.
+- Merchandising.
+
+Autres filières de Licence Pro — Gestion des petites et moyennes organisations :
+- Gestion des Ressources Humaines.
+- Gestion des Collectivités Territoriales Décentralisées.
+- Gestion Fiscale.
+- Gestion de Projets PMP-ISP.
+- Comptabilité et Finance.
+- Audit et Contrôle de Gestion.
+- Création et Management des Entreprises Touristiques et Hôtelières.
+- Banque.
+
+Autres filières de Licence Pro — Informatique & Réseaux :
+- Concepteur Développeur Réseau et Internet.
+- Systèmes Informatiques et Réseaux.
+- Réseaux et Multimédia.
+- Génie Logiciel.
+
+============================================================
+23. FILIÈRES DES MASTERS PROFESSIONNELS
+============================================================
+
+A. Marketing Communication
+- Tourisme, Loisirs et Marketing des Services.
+- Communication et Publicité.
+- Marketing Communication et Stratégies Commerciales.
+
+B. Comptabilité / Droit / Fiscalité / Finance
+- Fiscalité, Droit des Affaires et Conseil d’Entreprise.
+- Finance d’Entreprise.
+- Comptabilité et Gestion.
+- Comptabilité Finance.
+- Banque.
+- Audit et Contrôle de Gestion.
+
+C. Management des Ressources Humaines
+- Management des Ressources Humaines et Relations Sociales.
+
+============================================================
+24. BOURSES DE FORMATION
+============================================================
+
+Les bourses de formation sont rendues possibles par les conventions signées entre l’ISP et des organismes d’appui au développement. Elles permettent à des jeunes issus de couches défavorisées de bénéficier de bourses partielles dans le cadre des projets PAD et D’come.
+
+Un appel à l’action est proposé sur le site : « Sollicitez une bourse ».
+
+============================================================
+25. CONTACTS ET CAMPUS
+============================================================
+
+Campus / site : ISP NDOG PASSI 3
+Adresse indiquée : Entrée carrière, derrière la station Pétrolex Boko.
+Téléphones : 243 032 979 / 679 301 451 / 679 843 499 / 690 323 626.
+Emails : ispinfo1@gmail.com / isp@piderc.org / infos@piderc.org.
+Web : www.piderc.org.
+
+Campus / site : ISP AKWA
+Adresse indiquée : En face du Palais DICKA Akwa, au 2ème étage.
+Téléphones : 243 032 979 / 679 301 451 / 679 843 499 / 690 323 626.
+Emails : ispinfo1@gmail.com / isp@piderc.org / infos@piderc.org.
+Web : www.piderc.org.
+
+Le site propose également un service d’orientation WhatsApp et des formulaires d’inscription / préinscription, mais les formulaires nécessitent JavaScript.
+
+============================================================
+26. TÉMOIGNAGES CITÉS
+============================================================
+
+Quelques témoignages d’anciens apprenants ou partenaires sont publiés sur la page Groupe ISP :
+
+- Alexi DJATSA, Promotion 2007-2008-MSI, Promoteur GEMSI : indique avoir pu créer sa petite entreprise et fonder sa famille grâce à l’ISP.
+- Yannick NGOUIFFE, Promotion 2014-2015 Graphisme & Design : indique que le stage offert par l’ISP lui a permis de décrocher son premier emploi à MEDIA GRAPHIC.
+- Eltrine NGUIKA, Promotion 2014-2015-AD : indique que l’ISP l’a beaucoup changée et qu’elle a accepté une proposition d’embauche au sein du groupe.
+- Kamdem Théophile, Promotion 2015-2016-CIG : indique avoir exploré le monde de la fiscalité dans le cabinet MASCO grâce à son stage.
+- Kamga Linda, Promotion 2012-2013 Graphisme & Design : retient l’importance de saisir et exploiter les opportunités.
+- Pacelie MADJOUKOUO, Promotion 2013-2014-SC : après une formation en Secrétariat Comptable, elle a ouvert sa propre structure, puis est revenue à l’ISP pour une formation en Infographie; elle indique travailler ensuite comme Secrétaire Comptable au groupe BOCOM.
+- Molle Priso Cathérine, Promotion 2015-2016-DT : indique que l’ISP lui a permis de sortir d’elle-même et d’apprendre beaucoup de choses.
+- Fomekong Collinet, Promotion 2010-2011-RIT : indique être fier d’être passé par l’ISP et d’avoir obtenu son premier emploi.
+
+============================================================
+27. ACTUALITÉS ET INFORMATIONS RÉCENTES AFFICHÉES SUR LE SITE
+============================================================
+
+Le site affiche notamment les actualités suivantes :
+
+- 10 juin 2026 : Pourquoi l’ISP et IFC-GMS Consulting Group figurent dans le classement des instituts de références en matière de formation professionnelle au Cameroun ?
+- 7 août 2025 : Signature officielle de convention entre l’Université de Douala et l’Institut Supérieur Panafricain.
+- 20 juin 2025 : Que faire après un Baccalauréat C au Cameroun ?
+- Article orientation : Que faire après un Bacc D au Cameroun ? Filières d’avenir et écoles à privilégier.
+- 19 juin 2025 : Les filières et écoles accessibles avec un Bac B Économie au Cameroun.
+- Article orientation : Les filières et écoles accessibles avec un Bac A4 au Cameroun.
+- 30 juillet 2021 : Résultats du BTS 2020-2021 — ISP fait encore des 100%.
+- 31 août 2020 : Danielle Tafadji, ancienne apprenante à ISP, témoigne.
+- Visite du Délégué régional de l’Emploi et de la Formation Professionnelle pour le Littoral, dans le cadre d’une tournée officielle annoncée le 04 mars 2020 au campus ISP Akwa.
+
+Information affichée en bandeau : « Concours d’Entrée 2026 à ISPAN : Les inscriptions sont ouvertes ! » avec un bouton de dépôt de dossier redirigeant vers isp-ispan.org.
+
+============================================================
+28. REPÈRES POUR UN AGENT IA / CHATBOT
+============================================================
+
+Pour répondre aux utilisateurs, l’agent IA doit distinguer :
+
+- ISP / PIDERC : entité historique de formation professionnelle et continue.
+- ISPAN : Institut Supérieur Panafricain, lié aux cycles BTS, Licences Professionnelles et Masters Professionnels.
+- Cycle BTS : accessible après le Baccalauréat; peut être suivi en initial ou en alternance à partir de la deuxième année.
+- Formation professionnelle : adaptée aussi aux candidats sans prérequis, avec tronc commun de deux mois.
+- Formation continue : destinée aux personnes ayant déjà des bases ou de l’expérience et souhaitant renforcer leurs compétences.
+- Formation en alternance : formation partagée entre l’école et l’entreprise partenaire.
+- Licences Professionnelles : accessibles sur étude de dossier après Bac+2 ou diplôme équivalent.
+- Bourses : bourses partielles possibles pour jeunes issus de couches défavorisées via projets PAD et D’come.
+- Contacts : les deux campus cités sont Ndog Passi 3 et Akwa; les numéros de téléphone et emails sont les mêmes sur les deux campus.
+
+L’agent doit éviter d’inventer des frais de scolarité, dates d’examens, conditions non listées ou détails non présents dans cette base. Pour les informations non couvertes, il doit inviter l’utilisateur à contacter ISP via les coordonnées officielles.
+
+============================================================
+29. SOURCES CONSULTÉES
+============================================================
+
+- Accueil : https://piderc.org/
+- Le Président : https://piderc.org/mot-du-delegue/
+- Le Groupe ISP : https://piderc.org/isp-ispr/
+- Bourses de formation : https://piderc.org/bourses-de-formation/
+- Contactez-nous : https://piderc.org/contactez-nous/
+- Cycle de Formation Professionnelle : https://piderc.org/cycle-de-formation-professionnelle/
+- Cycle BTS : https://piderc.org/cycle-bts/
+- Formation Continue : https://piderc.org/formation-continue/
+- Cycle des Certifications : https://piderc.org/cycle-des-certifications/
+- Cycle des Licences Pro et Masters Pro : https://piderc.org/cycle-des-licences-pro-et-master-pro/
+- Formation en Alternance : https://piderc.org/formation-en-alternance/
+- Organigramme ISP PDF : https://piderc.org/wp-content/uploads/2023/06/Organigramme-ISP.pdf

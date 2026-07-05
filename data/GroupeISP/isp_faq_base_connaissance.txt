@@ -1,0 +1,129 @@
+SOURCE: https://piderc.org/foire-aux-questions/
+PAGE: Foire Aux Questions - ISP
+DATE D'EXTRACTION: 2026-07-03
+FORMAT: Base de connaissance texte structurée pour ingestion RAG / chatbot
+LANGUE: Français
+
+============================================================
+BASE DE CONNAISSANCE — FAQ ISP
+============================================================
+
+[SECTION] Présentation du groupe ISP
+
+Question: Parlez-moi du groupe ISP.
+Réponse: Le groupe ISP est constitué de deux entités principales. La première est l'Institut de Formation Professionnelle et de Spécialisation du PIDERC, créé en novembre 2007 et placé sous la tutelle du Ministère de l'Emploi et de la Formation Professionnelle. La deuxième est l'Institut Supérieur Panafricain, autorisé par le Ministère de l'Enseignement Supérieur et placé sous la tutelle académique de l'Université de Douala, avec des tutelles techniques telles que l'École Nationale Supérieure Polytechnique de Douala et l'ESSEC Business School. Le groupe ISP est également partenaire de l'Institut Sorbonne International de France, ce qui ouvre des possibilités d'obtention de diplômes à reconnaissance internationale.
+
+[SECTION] Orientation et clarification du besoin de formation
+
+Question: Quelles questions un candidat doit-il se poser avant de choisir une formation ?
+Réponse: Avant de choisir une formation, le candidat doit clarifier ses motivations et son projet professionnel. Il doit notamment identifier le métier qui le passionne, le secteur dans lequel il souhaite bâtir une carrière, les personnes qui l'inspirent dans ce domaine, les opportunités professionnelles existantes, l'entreprise dans laquelle il aimerait travailler, le poste qu'il aimerait occuper et la formation qui correspond le mieux à son objectif. Il est aussi conseillé de se projeter sur 5 à 10 ans afin d'évaluer l'avenir du métier visé.
+
+Question: Que faire lorsqu'on n'a aucune idée de la formation à choisir ?
+Réponse: La personne peut commencer par lister trois métiers qui l'intéressent et trois filières qui l'attirent, même si elle hésite encore. Elle doit ensuite réduire chaque liste à un seul choix en éliminant les options les moins cohérentes avec ses aspirations et son potentiel. Une fois le choix provisoire effectué, elle doit se documenter, échanger avec des professionnels du domaine, éviter le suivisme et s'assurer que son choix correspond à une réelle opportunité de marché.
+
+Question: Que faire lorsqu'on est convaincu de son choix de formation ?
+Réponse: Lorsqu'un candidat est convaincu de son choix, il peut comparer les avantages proposés par différentes écoles. Il doit vérifier la fiabilité des informations reçues, s'assurer que les promesses sont vérifiables et évaluer le sérieux des interlocuteurs avant de s'engager.
+
+[SECTION] Différenciation et approche pédagogique ISP
+
+Question: Qu'est-ce qui différencie ISP des autres écoles ou centres de formation ?
+Réponse: ISP met en avant une approche pédagogique intégratrice, proche des réalités du monde professionnel. Le groupe valorise la qualification professionnelle dès la première année, la possibilité de poursuivre vers le BTS en cours du soir, l'intermédiation avec les apprenants, l'accompagnement vers le stage, le réseau d'entreprises partenaires et l'insertion professionnelle. ISP insiste davantage sur les opportunités de stage et d'emploi que sur de simples taux de réussite aux examens.
+
+Question: ISP garantit-il des stages aux apprenants ?
+Réponse: Oui. ISP met en avant la garantie du stage grâce à un réseau d'environ 250 entreprises partenaires qui collaborent avec le groupe depuis 2007.
+
+Question: ISP met-il les apprenants en relation avec des entreprises ?
+Réponse: Oui. ISP dispose d'un service de coopération chargé de placer les apprenants en stage ou en alternance, afin de les aider à atteindre leurs objectifs opérationnels et professionnels.
+
+[SECTION] Conditions d'accès et niveau requis
+
+Question: Peut-on faire une formation ISP même si on pense ne pas avoir le niveau requis ?
+Réponse: ISP considère qu'il faut distinguer le quotient intellectuel du quotient émotionnel. La formation professionnelle sollicite fortement la capacité à résoudre des problèmes concrets. Le candidat doit donc évaluer sa motivation, sa capacité d'engagement et sa volonté d'apprendre, sans se limiter par des barrières psychologiques liées à son niveau scolaire de départ.
+
+[SECTION] Diplômes et reconnaissance
+
+Question: Quels diplômes ISP délivre-t-il ?
+Réponse: Les diplômes dépendent du cursus et de la spécialité choisie. Les formations peuvent mener à des diplômes professionnels comme le DQP ou le CQP, généralement sur une durée maximale de 12 mois, ou au BTS sur une durée de deux ans. Le BTS peut ensuite permettre de poursuivre vers la Licence ou le Master.
+
+Question: Les diplômes ISP sont-ils reconnus à l'étranger ?
+Réponse: ISP affirme que ses diplômes sont reconnus au niveau national et international, en raison de son agrément par l'État du Cameroun à travers le MINEFOP et le MINESUP, ainsi que de son partenariat avec l'Institut Sorbonne International.
+
+Question: Quelle est la différence entre le DQP et le CQP ?
+Réponse: ISP présente le DQP et le CQP comme des diplômes professionnels dont l'appellation dépend du référentiel défini par le ministère. L'un ne doit pas être considéré automatiquement comme supérieur à l'autre; ils attestent tous deux de qualifications professionnelles dans un métier donné.
+
+Question: Après un DQP, peut-on continuer directement à l'université sans le Baccalauréat ?
+Réponse: L'accès à un cycle universitaire nécessite l'obtention du Baccalauréat ou d'un équivalent. Chez ISP, un apprenant peut obtenir un DQP au cours de la première année et poursuivre en niveau 2 BTS l'année suivante, à condition de justifier du Baccalauréat ou d'un équivalent pour la suite académique.
+
+Question: Quelle est l'équivalence académique du DQP ou du CQP ?
+Réponse: Le DQP et le CQP sont des diplômes professionnels. Ils certifient que l'apprenant possède les qualifications nécessaires pour exercer le métier appris. ISP précise qu'ils n'ont pas d'équivalence académique directe, car ils sont davantage orientés vers la spécialisation et la pratique professionnelle.
+
+[SECTION] Cursus classique et cursus en alternance
+
+Question: Que signifie cursus classique ?
+Réponse: Le cursus classique correspond au mode de formation professionnelle le plus courant. L'apprenant suit sa formation en salle, puis effectue un stage à la fin du parcours. La durée du stage varie généralement entre un et trois mois.
+
+Question: Que signifie cursus en alternance ?
+Réponse: Le cursus en alternance permet à l'apprenant d'être placé dans une entreprise partenaire pendant une partie de la formation. Il alterne alors entre l'école et l'entreprise. Pendant la période en entreprise, les cours peuvent se tenir le soir. La durée de l'alternance peut varier entre trois et six mois.
+
+Question: Toutes les spécialités ISP sont-elles disponibles en alternance ?
+Réponse: Non. ISP précise que toutes les spécialités ne sont pas nécessairement ouvertes au cursus en alternance.
+
+Question: L'entreprise paie-t-elle l'apprenant en cursus d'alternance ?
+Réponse: La rémunération n'est pas automatique. Elle dépend de l'entreprise, de l'engagement de l'apprenant et du comportement qu'il adopte au sein de la structure d'accueil.
+
+[SECTION] Emploi, stage et insertion professionnelle
+
+Question: ISP garantit-il l'emploi après la formation ?
+Réponse: ISP ne présente pas l'emploi comme une garantie automatique. Le groupe garantit plutôt le stage, qui constitue une passerelle vers l'emploi. Il revient ensuite à l'apprenant de transformer cette opportunité de stage en emploi durable.
+
+Question: Les formations ISP sont-elles orientées vers l'emploi ?
+Réponse: Oui. ISP met l'accent sur l'insertion professionnelle, les stages, l'alternance, les partenariats avec les entreprises et l'accompagnement des apprenants vers des situations concrètes de travail.
+
+[SECTION] Frais, réductions et paiement
+
+Question: Peut-on négocier le coût de la formation ?
+Réponse: ISP indique que le coût de la formation n'est pas négociable. Cependant, des réductions peuvent être accordées selon le mode de paiement: une réduction de 10% pour un paiement comptant, ou une réduction de 5% pour un paiement en deux tranches dans un délai d'un mois.
+
+[SECTION] Matériel informatique et ateliers
+
+Question: ISP offre-t-il des ordinateurs aux étudiants ?
+Réponse: ISP n'offre pas d'ordinateurs aux étudiants. Toutefois, le groupe peut accompagner les apprenants dans le choix d'un ordinateur adapté aux exigences de leur filière.
+
+Question: Peut-on visiter les ateliers ?
+Réponse: Oui, les ateliers sont disponibles au campus ISP Ndog Passi, qui est le campus principal où se déroulent la plupart des séances pratiques des filières industrielles. Pour les apprenants ou visiteurs du campus ISP Akwa, les ateliers concernés se trouvent donc au campus principal.
+
+[SECTION] Horaires de cours
+
+Question: Quels sont les horaires de cours à ISP ?
+Réponse: Les cours du jour se tiennent généralement de 08h à 15h. Les cours du soir ont lieu généralement de 17h30 à 21h, sauf changement décidé par la direction académique.
+
+[SECTION] Choix des filières et formations porteuses
+
+Question: Quelles sont les filières les plus porteuses ou les formations qui paient le plus ?
+Réponse: ISP considère qu'il n'existe pas de sous-métiers. Le plus important est de choisir une formation alignée avec son potentiel, son profil, ses aspirations et les besoins du marché. L'apprenant doit chercher à exceller dans son domaine afin de devenir un apporteur de solutions plutôt qu'un simple chercheur d'emploi. Les filières proposées par ISP sont présentées comme répondant aux besoins du marché, même si elles ne couvrent pas tous les métiers possibles.
+
+Question: Où trouver la liste des filières ISP ?
+Réponse: Les filières sont organisées par cycles: formations professionnelles, BTS, Licences professionnelles et Masters. Le site propose des pages dédiées à chaque cycle de formation.
+
+[SECTION] Avantages offerts par ISP
+
+Question: Quels sont les principaux avantages du groupe ISP ?
+Réponse: ISP met en avant plusieurs avantages: 18 années d'expérience, un réseau de partenaires facilitant les stages et l'alternance, la possibilité d'une double diplomation DQP/CQP et BTS en deux ans, l'accès à des diplômes internationaux depuis le Cameroun, l'intégration possible à un incubateur, le travail sur des cas réels, l'accompagnement des apprenants dès l'orientation et l'aide à l'intégration dans une structure de stage correspondant à la formation suivie.
+
+Question: ISP accompagne-t-il les apprenants avant et pendant la formation ?
+Réponse: Oui. ISP accompagne les apprenants dans le processus d'orientation, dans le choix de la spécialité, dans la compréhension des besoins du marché, puis dans la recherche de stages et d'opportunités en lien avec leur formation.
+
+[SECTION] Contact et accompagnement
+
+Question: Comment entrer en contact avec un conseiller ISP ?
+Réponse: La page FAQ indique qu'il est possible d'entrer directement en contact avec un conseiller via un lien WhatsApp présent sur le site.
+
+============================================================
+NOTES POUR INGESTION EN BASE
+============================================================
+
+Type de contenu: FAQ / base de connaissance institutionnelle.
+Organisation: Groupe ISP.
+Thèmes principaux: formation professionnelle, BTS, Licence, Master, DQP, CQP, alternance, stages, insertion professionnelle, orientation, diplômes, frais de formation, horaires, campus, ateliers.
+Usage recommandé: chatbot d'information, assistant d'orientation, moteur de recherche interne, FAQ automatisée.
+

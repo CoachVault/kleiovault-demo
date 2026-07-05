@@ -1,0 +1,216 @@
+SOURCE DOCUMENT: FICHE_RENSEIGNEMENT_L1.docx
+TYPE: Fiche de renseignement ISP convertie en texte pour ingestion dans une base de connaissance.
+
+==============================
+FICHE RENSEIGNEMENT L1
+==============================
+
+REPUBLIC OF CAMEROON
+
+Peace- Work - Fatherland
+
+REPUBLIQUE DU CAMEROUN
+
+Paix-Travail–Patrie
+
+MINISTERE DE L’ENSEIGNEMENT SUPERIEUR
+
+MINISTRY OF HIGHER EDUCATION
+
+FICHE DE RENSEIGNEMENT-Licence 1-Année 26-27
+
+Constitution du dossier d'inscription:
+
+*Fiche d'inscription *02 chemises cartonnées *02 photos 4*4 *Photocopie du Baccalauréat *Photocopie de l'acte de naissance *01 rame de format A4 *EPI (pour toutes les filières industrielles)
+
+Cours du jour et du soir
+
+Date de rentrée: 15 Sept.
+
+Spécialité
+
+Réf
+
+Frais de Scolarité
+
+1ère tranche
+
+Jour
+
+Soir
+
+Jour
+
+Soir
+
+Marketing Management Commercial
+
+MMC
+
+300 000
+
+300 000
+
+150 000
+
+150 000
+
+Comptabilité Finance Audit
+
+CFA
+
+300 000
+
+300 000
+
+150 000
+
+150 000
+
+Gestion Logistique & Transport
+
+GLT
+
+300 000
+
+300 000
+
+150 000
+
+150 000
+
+Douane Transit
+
+DoT
+
+300 000
+
+300 000
+
+150 000
+
+150 000
+
+Gestion des Ressources Humaines
+
+GRH
+
+300 000
+
+300 000
+
+150 000
+
+150 000
+
+Qualité Hygiène Sécurité Environnement
+
+QHSE
+
+300 000
+
+300 000
+
+150 000
+
+150 000
+
+Marketing Numérique/Digital & E-Commerce
+
+ECMN
+
+300 000
+
+300 000
+
+150 000
+
+150 000
+
+Infographie & WebDesign
+
+IWD
+
+350 000
+
+350 000
+
+175 000
+
+175 000
+
+Génie Logiciel
+
+Génie Log
+
+350 000
+
+350 000
+
+175 000
+
+175 000
+
+Hydraulique Urbaine et Assainissements
+
+HUA
+
+350 000
+
+350 000
+
+175 000
+
+175 000
+
+Autres frais
+
+Frais d’inscription: 50 000FCFA / Frais de livret de notes et médical: 5 000 FCFA
+
+Modalités de paiement:
+
+Option 1: réduction de 10% pour tout paiement au comptant à l’inscription
+
+Option2: réduction de 05% pout tout paiement à deux tranches sur une échéance de 1 mois
+
+Option 3: Paiement en trois tranches sans réduction:
+
+40% à l'inscription, 30% au plus tard le 05 Décembre, 30% au plus tard le 15 février de l’année en cours
+
+Option 4: Paiement sur échéance mensuelle à solder au plus tard le 31 Mars de l’année en cours
+
+Moyens de paiement:
+
+Auprès de nos services de scolarité à Akwa (face Palais Dicka) ou Ndogpassi (derrière Pétrolex)
+
+Versement en compte à Advans Cameroun Cpte N°: CA-101-019882/RIM: 164055
+
+Exigez toujours votre reçu après tout paiement. Seuls les services de la scolarité sont autorisés à vous délivrer un reçu.
+
+Les plus: STAGES ASSURES + EXCURSION + INITIATION A L’ENTREPRENEURIAT DIGITAL
+
+NB: Nous vous aidons à choisir l’ordinateur qui correspond à votre spécialité de formation
+
+ISP AKWA – Immeuble en face du palais DICKA/ ISP Ndog Passi- Entrée carrière derrière Petrolex Boko/Yaoundé-Rond point Longkak(entrée Bastos)
+
+ISP AKWA – Immeuble en face du palais DICKA/ ISP Ndog Passi- Entrée carrière derrière Petrolex Boko/Yaoundé-Rond point Longkak(entrée Bastos)
+
+/ Tél: 679301451/690323626/Whatsapp: 651798939/ispinfo1gmail.com/isp@piderc.org/www.piderc.org
+
+ISP AKWA – Immeuble en face du palais DICKA/ ISP Ndog Passi- Entrée ISP à l’Entrée carrière)/Yaoundé-Rond point Longkak(entrée Bastos)
+
+==============================
+TABLEAUX STRUCTURÉS POUR INGESTION
+==============================
+
+TABLEAU STRUCTURÉ 1
+Spécialité: Marketing Management Commercial | Réf: MMC | Frais de scolarité - jour: 300 000 | Frais de scolarité - soir: 300 000 | 1ère tranche - jour: 150 000 | 1ère tranche - soir: 150 000
+Spécialité: Comptabilité Finance Audit | Réf: CFA | Frais de scolarité - jour: 300 000 | Frais de scolarité - soir: 300 000 | 1ère tranche - jour: 150 000 | 1ère tranche - soir: 150 000
+Spécialité: Gestion Logistique & Transport | Réf: GLT | Frais de scolarité - jour: 300 000 | Frais de scolarité - soir: 300 000 | 1ère tranche - jour: 150 000 | 1ère tranche - soir: 150 000
+Spécialité: Douane Transit | Réf: DoT | Frais de scolarité - jour: 300 000 | Frais de scolarité - soir: 300 000 | 1ère tranche - jour: 150 000 | 1ère tranche - soir: 150 000
+Spécialité: Gestion des Ressources Humaines | Réf: GRH | Frais de scolarité - jour: 300 000 | Frais de scolarité - soir: 300 000 | 1ère tranche - jour: 150 000 | 1ère tranche - soir: 150 000
+Spécialité: Qualité Hygiène Sécurité Environnement | Réf: QHSE | Frais de scolarité - jour: 300 000 | Frais de scolarité - soir: 300 000 | 1ère tranche - jour: 150 000 | 1ère tranche - soir: 150 000
+Spécialité: Marketing Numérique/Digital & E-Commerce | Réf: ECMN | Frais de scolarité - jour: 300 000 | Frais de scolarité - soir: 300 000 | 1ère tranche - jour: 150 000 | 1ère tranche - soir: 150 000
+Spécialité: Infographie & WebDesign | Réf: IWD | Frais de scolarité - jour: 350 000 | Frais de scolarité - soir: 350 000 | 1ère tranche - jour: 175 000 | 1ère tranche - soir: 175 000
+Spécialité: Génie Logiciel | Réf: Génie Log | Frais de scolarité - jour: 350 000 | Frais de scolarité - soir: 350 000 | 1ère tranche - jour: 175 000 | 1ère tranche - soir: 175 000
+Spécialité: Hydraulique Urbaine et Assainissements | Réf: HUA | Frais de scolarité - jour: 350 000 | Frais de scolarité - soir: 350 000 | 1ère tranche - jour: 175 000 | 1ère tranche - soir: 175 000

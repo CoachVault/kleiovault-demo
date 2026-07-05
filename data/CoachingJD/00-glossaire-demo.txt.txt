@@ -1,0 +1,32 @@
+GLOSSAIRE ET QUESTIONS FRÉQUENTES COACHINGJD
+
+Sujet : Indicateurs immobiliers
+
+Un indicateur immobilier est une mesure utilisée pour analyser la performance, le risque ou la rentabilité d’un immeuble.
+
+Les principaux indicateurs immobiliers utilisés dans CoachingJD sont :
+- MRB : multiplicateur de revenu brut ;
+- MRN : multiplicateur de revenu net ;
+- TGA : taux global d’actualisation ;
+- taux d’inoccupation ;
+- revenu net d’opération ;
+- cashflow ;
+- rendement courant ;
+- rendement sur la mise de fonds ;
+- taux de recouvrement de la dette ;
+- ratio de la dette.
+
+Question : Donne-moi un indicateur immobilier.
+Réponse : Un indicateur immobilier important est le TGA, ou taux global d’actualisation. Il permet d’évaluer le rendement d’un immeuble. D’autres indicateurs utiles sont le MRB, le MRN, le taux d’inoccupation, le revenu net d’opération et le cashflow.
+
+Question : Quels sont les indicateurs immobiliers à analyser ?
+Réponse : Les indicateurs à analyser sont notamment le MRB, le MRN, le TGA, le taux d’inoccupation, le revenu net d’opération, le cashflow, le rendement courant, le rendement sur la mise de fonds, le taux de recouvrement de la dette et le ratio de la dette.
+
+Question : C’est quoi le MRB ?
+Réponse : Le MRB est le multiplicateur de revenu brut. Il permet de comparer le prix d’un immeuble avec ses revenus bruts.
+
+Question : C’est quoi le MRN ?
+Réponse : Le MRN est le multiplicateur de revenu net. Il permet de comparer le prix d’un immeuble avec son revenu net.
+
+Question : C’est quoi le TGA ?
+Réponse : Le TGA est le taux global d’actualisation. Il permet d’évaluer le rendement d’un immeuble.

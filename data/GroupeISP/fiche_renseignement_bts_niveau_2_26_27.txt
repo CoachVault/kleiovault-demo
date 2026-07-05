@@ -1,0 +1,233 @@
+SOURCE DOCUMENT: FICHE_RENSEIGNEMENT_BTS_2.docx
+TYPE: Fiche de renseignement ISP convertie en texte pour ingestion dans une base de connaissance.
+
+==============================
+FICHE RENSEIGNEMENT BTS 2
+==============================
+
+REPUBLIC OF CAMEROON
+
+Peace- Work - Fatherland
+
+REPUBLIQUE DU CAMEROUN
+
+Paix-Travail–Patrie
+
+Aut: N°25-05767/L/MINESUP/SG/DDES/SD/-ESUP/SDA/NA Aut: N°25-05767/L/MINESUP/SG/DDES/SD/-ESUP/SDA/NA
+
+BTS-LICENCE PRO-MASTER PRO HND-BACHELOR-MASTER DEGREE
+
+MINISTRY OF HIGHER EDUCATION
+
+MINISTERE DE L’ENSEIGNEMENT SUPERIEUR
+
+FICHE DE RENSEIGNEMENT-BTS Niv. 2-Année 26-27
+
+Constitution du dossier d'inscription:
+
+*Fiche d'inscription *02 chemises cartonnées *02 photos 4*4 *Photocopie du Baccalauréat *Relevé_Niveau 1
+
+*Photocopie de l'acte de naissance *01 rame de format A4 *EPI (pour toutes les filières industrielles)
+
+Cours du jour et du soir
+
+Date de rentrée: 22 Sept. 2023
+
+Spécialité
+
+Réf
+
+Frais de Scolarité
+
+1ère tranche
+
+Jour
+
+Soir
+
+Jour
+
+Soir
+
+Assistant Manager
+
+AMA
+
+280 000
+
+250 000
+
+130 000
+
+120 000
+
+Marketing, Commerce Vente
+
+MCV
+
+280 000
+
+250 000
+
+130 000
+
+120 000
+
+Comptabilité & Gestion des Entreprises
+
+CGE
+
+280 000
+
+250 000
+
+130 000
+
+120 000
+
+Gestion des Ressources Humaines
+
+GRH
+
+280 000
+
+250 000
+
+130 000
+
+120 000
+
+Banque Finance
+
+BF
+
+280 000
+
+250 000
+
+130 000
+
+120 000
+
+Gestion Logistique & Transport
+
+GLT
+
+280 000
+
+280 000
+
+130 000
+
+120 000
+
+Douane Transit
+
+DoT
+
+280 000
+
+250 000
+
+130 000
+
+120 000
+
+Marketing Numérique/Digital & E-Commerce
+
+ECMN
+
+295 000
+
+250 000
+
+165 000
+
+140 000
+
+Infographie & WebDesign
+
+IWD
+
+295 000
+
+265 000
+
+165 000
+
+140 000
+
+Génie Logiciel
+
+Génie Log
+
+280 000
+
+250 000
+
+130 000
+
+120 000
+
+Installation Sanitaire
+
+IS
+
+380 000
+
+280 000
+
+180 000
+
+150 000
+
+Autres frais
+
+Frais d’inscription: 30 000FCFA / Frais de livret de notes et médical: 5 000 FCFA
+
+Modalités de paiement:
+
+Option 1: réduction de 10% pour tout paiement au comptant à l’inscription
+
+Option2: réduction de 05% pout tout paiement à deux tranches sur une échéance de 01 mois
+
+Option 3: Paiement en trois tranches sans réduction:
+
+40% à l'inscription, 30% au plus tard le 05 Décembre, 30% au plus tard le 25 Janvier de l’année en cours
+
+Moyens de paiement:
+
+Auprès de nos services de scolarité à Akwa (face Palais Dicka) ou Ndogpassi (derrière Pétrolex)
+
+Versement en compte à Advans Cameroun Cpte N°: CA-101-019882/RIM: 164055
+
+Exigez toujours votre reçu après tout paiement. Seuls les services de la scolarité sont autorisés à vous délivrer un reçu.
+
+Les plus: STAGES ASSURES + EXCURSION + INITIATION A L’ENTREPRENEURIAT DIGITAL
+
+NB: Nous vous aidons à choisir l’ordinateur qui correspond à votre spécialité de formation
+
+ISP AKWA – Immeuble en face du palais DICKA/ ISP Ndog Passi- Entrée carrière derrière Petrolex Boko/Yaoundé-Rond point Longkak(entrée Bastos)
+
+ISP AKWA – Immeuble en face du palais DICKA/ ISP Ndog Passi- Entrée carrière derrière Petrolex Boko/Yaoundé-Rond point Longkak(entrée Bastos)
+
+/ Tél: 679301451/690323626/Whatsapp: 651798939/ispinfo1gmail.com/isp@piderc.org/www.piderc.org
+
+ISP AKWA – Immeuble en face du palais DICKA/ ISP Ndog Passi- Entrée ISP à l’Entrée carrière)/Yaoundé-Rond point Longkak(entrée Bastos)
+
+==============================
+TABLEAUX STRUCTURÉS POUR INGESTION
+==============================
+
+TABLEAU STRUCTURÉ 1
+Spécialité: Assistant Manager | Réf: AMA | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Marketing, Commerce Vente | Réf: MCV | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Comptabilité & Gestion des Entreprises | Réf: CGE | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Gestion des Ressources Humaines | Réf: GRH | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Banque Finance | Réf: BF | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Gestion Logistique & Transport | Réf: GLT | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 280 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Douane Transit | Réf: DoT | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Marketing Numérique/Digital & E-Commerce | Réf: ECMN | Frais de scolarité - jour: 295 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 165 000 | 1ère tranche - soir: 140 000
+Spécialité: Infographie & WebDesign | Réf: IWD | Frais de scolarité - jour: 295 000 | Frais de scolarité - soir: 265 000 | 1ère tranche - jour: 165 000 | 1ère tranche - soir: 140 000
+Spécialité: Génie Logiciel | Réf: Génie Log | Frais de scolarité - jour: 280 000 | Frais de scolarité - soir: 250 000 | 1ère tranche - jour: 130 000 | 1ère tranche - soir: 120 000
+Spécialité: Installation Sanitaire | Réf: IS | Frais de scolarité - jour: 380 000 | Frais de scolarité - soir: 280 000 | 1ère tranche - jour: 180 000 | 1ère tranche - soir: 150 000
